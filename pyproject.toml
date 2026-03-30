@@ -97,7 +97,7 @@ dependencies = [
     "pycodestyle==2.10.0",
     "pycparser==2.21",
     "pyflakes==3.0.1",
-    "pygments==2.14.0",
+    "pygments==2.20.0",
     "pyproject-hooks==1.0.0",
     "pyte==0.8.1",
     "python-dateutil==2.8.2",
