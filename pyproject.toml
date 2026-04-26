@@ -57,7 +57,7 @@ dependencies = [
     "executing==1.2.0",
     "flake8==6.0.0",
     "gitdb==4.0.10",
-    "gitpython==3.1.31",
+    "gitpython==3.1.47",
     "hitchbuild==0.6.3",
     "hitchrunpy==0.11.3",
     "hitchstory==0.20.1",
